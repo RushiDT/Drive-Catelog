@@ -1,0 +1,57 @@
+<h2 class="sr-only">Drive catalog dashboard mockup with search, scan button, drive map, and space usage by category</h2>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:1.25rem;flex-wrap:wrap">
+<div>
+<p style="font-size:18px;font-weight:500;margin:0">Drive catalog</p>
+<p style="font-size:13px;color:var(--text-secondary);margin:2px 0 0">4 drives · last synced 2 min ago</p>
+</div>
+<button onclick="sendPrompt('Run a scan now')" style="display:flex;align-items:center;gap:6px"><i class="ti ti-refresh" style="font-size:16px" aria-hidden="true"></i>Scan now</button>
+</div>
+
+<div style="position:relative;margin-bottom:1.5rem">
+<i class="ti ti-search" style="position:absolute;left:12px;top:50%;transform:translateY(-50%);font-size:16px;color:var(--text-muted)" aria-hidden="true"></i>
+<input type="text" placeholder="Search files across drives..." style="width:100%;padding-left:36px;box-sizing:border-box"/>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-bottom:1.5rem">
+<div style="background:var(--surface-1);border-radius:var(--radius);padding:1rem"><p style="font-size:13px;color:var(--text-secondary);margin:0">Total drives</p><p style="font-size:24px;font-weight:500;margin:4px 0 0">4</p></div>
+<div style="background:var(--surface-1);border-radius:var(--radius);padding:1rem"><p style="font-size:13px;color:var(--text-secondary);margin:0">Total capacity</p><p style="font-size:24px;font-weight:500;margin:4px 0 0">7.5 TB</p></div>
+<div style="background:var(--surface-1);border-radius:var(--radius);padding:1rem"><p style="font-size:13px;color:var(--text-secondary);margin:0">Used</p><p style="font-size:24px;font-weight:500;margin:4px 0 0">5.66 TB</p></div>
+<div style="background:var(--surface-1);border-radius:var(--radius);padding:1rem"><p style="font-size:13px;color:var(--text-secondary);margin:0">Free</p><p style="font-size:24px;font-weight:500;margin:4px 0 0">1.84 TB</p></div>
+</div>
+
+<p style="font-size:14px;font-weight:500;margin:0 0 10px">Drive map</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:1.5rem">
+
+<div class="node" onclick="sendPrompt('Show me everything on drive E')" style="background:var(--surface-2);border:0.5px solid var(--border);border-radius:12px;padding:0.9rem;cursor:pointer">
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><span style="font-weight:500;font-size:14px">Drive E</span><span style="font-size:12px;background:var(--bg-success);color:var(--text-success);padding:2px 8px;border-radius:var(--radius)">Backup</span></div>
+<div style="height:6px;background:var(--surface-1);border-radius:3px;overflow:hidden;margin-bottom:6px"><div style="width:78%;height:100%;background:var(--fill-success)"></div></div>
+<p style="font-size:12px;color:var(--text-secondary);margin:0">3.1 TB of 4 TB used</p>
+</div>
+
+<div class="node" onclick="sendPrompt('Show me everything on drive F')" style="background:var(--surface-2);border:0.5px solid var(--border);border-radius:12px;padding:0.9rem;cursor:pointer">
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><span style="font-weight:500;font-size:14px">Drive F</span><span style="font-size:12px;background:var(--bg-pro);color:var(--text-pro);padding:2px 8px;border-radius:var(--radius)">Archive</span></div>
+<div style="height:6px;background:var(--surface-1);border-radius:3px;overflow:hidden;margin-bottom:6px"><div style="width:90%;height:100%;background:var(--fill-pro)"></div></div>
+<p style="font-size:12px;color:var(--text-secondary);margin:0">1.8 TB of 2 TB used</p>
+</div>
+
+<div class="node" onclick="sendPrompt('Show me everything on drive C')" style="background:var(--surface-2);border:0.5px solid var(--border);border-radius:12px;padding:0.9rem;cursor:pointer">
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><span style="font-weight:500;font-size:14px">Drive C</span><span style="font-size:12px;background:var(--bg-accent);color:var(--text-accent);padding:2px 8px;border-radius:var(--radius)">Live</span></div>
+<div style="height:6px;background:var(--surface-1);border-radius:3px;overflow:hidden;margin-bottom:6px"><div style="width:64%;height:100%;background:var(--fill-accent)"></div></div>
+<p style="font-size:12px;color:var(--text-secondary);margin:0">640 GB of 1 TB used</p>
+</div>
+
+<div class="node" onclick="sendPrompt('Show me everything on drive G')" style="background:var(--surface-2);border:0.5px solid var(--border);border-radius:12px;padding:0.9rem;cursor:pointer">
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><span style="font-weight:500;font-size:14px">Drive G</span><span style="font-size:12px;background:var(--surface-1);color:var(--text-secondary);padding:2px 8px;border-radius:var(--radius)">Other</span></div>
+<div style="height:6px;background:var(--surface-1);border-radius:3px;overflow:hidden;margin-bottom:6px"><div style="width:24%;height:100%;background:var(--text-muted)"></div></div>
+<p style="font-size:12px;color:var(--text-secondary);margin:0">120 GB of 500 GB used</p>
+</div>
+
+</div>
+
+<p style="font-size:14px;font-weight:500;margin:0 0 10px">Space used by category</p>
+<div style="display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;align-items:center;gap:10px"><span style="width:56px;font-size:12px;color:var(--text-secondary)">Backup</span><div style="flex:1;height:14px;background:var(--surface-1);border-radius:4px;overflow:hidden"><div style="width:41%;height:100%;background:var(--fill-success)"></div></div><span style="width:56px;font-size:12px;text-align:right">3.1 TB</span></div>
+<div style="display:flex;align-items:center;gap:10px"><span style="width:56px;font-size:12px;color:var(--text-secondary)">Archive</span><div style="flex:1;height:14px;background:var(--surface-1);border-radius:4px;overflow:hidden"><div style="width:24%;height:100%;background:var(--fill-pro)"></div></div><span style="width:56px;font-size:12px;text-align:right">1.8 TB</span></div>
+<div style="display:flex;align-items:center;gap:10px"><span style="width:56px;font-size:12px;color:var(--text-secondary)">Live</span><div style="flex:1;height:14px;background:var(--surface-1);border-radius:4px;overflow:hidden"><div style="width:8%;height:100%;background:var(--fill-accent)"></div></div><span style="width:56px;font-size:12px;text-align:right">640 GB</span></div>
+<div style="display:flex;align-items:center;gap:10px"><span style="width:56px;font-size:12px;color:var(--text-secondary)">Other</span><div style="flex:1;height:14px;background:var(--surface-1);border-radius:4px;overflow:hidden"><div style="width:2%;height:100%;background:var(--text-muted)"></div></div><span style="width:56px;font-size:12px;text-align:right">120 GB</span></div>
+</div>

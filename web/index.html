@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drive Catalog</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tabler Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand">
+                <img src="logo.png" alt="Logo" style="height: 32px; width: auto; object-fit: contain; border-radius: 4px;">
+                <span>Drive Catalog</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active" data-tab="dashboard-tab">
+                    <i class="ti ti-dashboard"></i> Dashboard
+                </a>
+                <a href="#" class="nav-item" data-tab="explorer-tab">
+                    <i class="ti ti-file-search"></i> File Explorer
+                </a>
+                <a href="#" class="nav-item" data-tab="duplicates-tab">
+                    <i class="ti ti-copy-off"></i> Duplicates Finder
+                </a>
+                <a href="#" class="nav-item" data-tab="health-tab">
+                    <i class="ti ti-activity-heartbeat"></i> SMART Health
+                </a>
+                <a href="#" class="nav-item" data-tab="manage-tab">
+                    <i class="ti ti-server-cog"></i> Manage Catalog
+                </a>
+                <a href="#" class="nav-item" data-tab="settings-tab">
+                    <i class="ti ti-device-floppy"></i> Backup & Settings
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="status-indicator-container">
+                    <span class="pulse-dot green"></span>
+                    <span id="system-status">System Live</span>
+                </div>
+                <div class="last-sync-text" id="last-sync-time">Last synced: Just now</div>
+            </div>
+        </aside>
+
+        <!-- Main Content Wrapper -->
+        <main class="main-content">
+            <!-- Top Controls Header -->
+            <header class="top-header">
+                <div class="header-title">
+                    <h1 id="tab-title">Dashboard</h1>
+                    <p id="tab-subtitle">Overall catalog stats and storage maps</p>
+                </div>
+                <div class="header-actions">
+                    <button id="header-scan-folder-btn" class="btn btn-dark" onclick="triggerScanFolder()">
+                        <i class="ti ti-folder-plus"></i> Scan Folder / Drive
+                    </button>
+                    <button class="btn btn-secondary" onclick="pullSyncFromSheets()">
+                        <i class="ti ti-cloud-download"></i> Sync From Sheets
+                    </button>
+                </div>
+            </header>
+
+            <!-- Dashboard Tab -->
+            <section id="dashboard-tab" class="tab-content active">
+                <!-- Metrics Grid -->
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-info">
+                            <span class="metric-label">Total Drives</span>
+                            <span class="metric-value" id="stat-total-drives">0</span>
+                        </div>
+                        <div class="metric-icon blue"><i class="ti ti-devices"></i></div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-info">
+                            <span class="metric-label">Total Capacity</span>
+                            <span class="metric-value" id="stat-total-capacity">0 TB</span>
+                        </div>
+                        <div class="metric-icon purple"><i class="ti ti-server"></i></div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-info">
+                            <span class="metric-label">Space Used</span>
+                            <span class="metric-value" id="stat-used-space">0 TB</span>
+                        </div>
+                        <div class="metric-icon orange"><i class="ti ti-chart-pie"></i></div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-info">
+                            <span class="metric-label">Free Space</span>
+                            <span class="metric-value" id="stat-free-space">0 TB</span>
+                        </div>
+                        <div class="metric-icon green"><i class="ti ti-shield-check"></i></div>
+                    </div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <!-- Drive Map Section -->
+                    <div class="panel drive-map-panel">
+                        <div class="panel-header">
+                            <h3>Drive Map</h3>
+                            <span class="panel-action" id="drive-count-subtitle">0 drives registered</span>
+                        </div>
+                        <div class="drive-grid" id="drive-grid-container">
+                            <!-- Dynamic Drive Cards will be injected here -->
+                        </div>
+                    </div>
+
+                    <!-- Side Stats Panel -->
+                    <div class="panel-side-layout">
+                        <!-- Tag Breakdown Panel -->
+                        <div class="panel tag-panel">
+                            <div class="panel-header">
+                                <h3>Space by Tag Category</h3>
+                            </div>
+                            <div class="category-bars-list" id="category-bars-container">
+                                <!-- Dynamic category progress bars will go here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- File Explorer Tab -->
+            <section id="explorer-tab" class="tab-content">
+                <div class="panel search-filter-panel">
+                    <div class="search-bar-row">
+                        <div class="search-input-wrapper">
+                            <i class="ti ti-search search-icon"></i>
+                            <input type="text" id="explorer-search" placeholder="Search files across all drives..." oninput="triggerSearch()">
+                        </div>
+                        <button class="btn btn-secondary" onclick="triggerScanSubfolder()" style="margin-left: 8px;">
+                            <i class="ti ti-folder-plus"></i> Scan Subfolder
+                        </button>
+                    </div>
+                    
+                    <div class="advanced-filters" id="advanced-filters-panel">
+                        <div class="filter-group">
+                            <label for="filter-drive">Drive</label>
+                            <select id="filter-drive" onchange="triggerSearch()">
+                                <option value="">All Drives</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="filter-tag">Tag Category</label>
+                            <select id="filter-tag" onchange="triggerSearch()">
+                                <option value="">All Tags</option>
+                                <!-- Dynamic options -->
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="filter-type">File Type</label>
+                            <select id="filter-type" onchange="triggerSearch()">
+                                <option value="">All Types</option>
+                                <option value="Video">Video</option>
+                                <option value="Audio">Audio</option>
+                                <option value="Image">Image</option>
+                                <option value="Document">Document</option>
+                                <option value="Archive">Archive</option>
+                                <option value="Installer">Installer</option>
+                                <option value="Other">Other</option>
+                                <option value="Directory">Folder</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="filter-min-size">Min Size</label>
+                            <select id="filter-min-size" onchange="triggerSearch()">
+                                <option value="0">Any</option>
+                                <option value="1048576">1 MB</option>
+                                <option value="104857600">100 MB</option>
+                                <option value="1073741824">1 GB</option>
+                                <option value="10737418240">10 GB</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="filter-max-size">Max Size</label>
+                            <select id="filter-max-size" onchange="triggerSearch()">
+                                <option value="">Any</option>
+                                <option value="104857600">100 MB</option>
+                                <option value="1073741824">1 GB</option>
+                                <option value="10737418240">10 GB</option>
+                                <option value="107374182400">100 GB</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel table-panel">
+                    <div class="panel-header">
+                        <h3>File Catalog</h3>
+                        <span class="item-count-badge" id="explorer-results-count">0 items found</span>
+                    </div>
+                    <div class="table-scroll">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Drive</th>
+                                    <th>Size</th>
+                                    <th>Category</th>
+                                    <th>Modified Date</th>
+                                    <th>Path</th>
+                                </tr>
+                            </thead>
+                            <tbody id="explorer-table-body">
+                                <!-- Dynamic File Rows will go here -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Duplicates Finder Tab -->
+            <section id="duplicates-tab" class="tab-content">
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-info">
+                            <span class="metric-label">Duplicate Files</span>
+                            <span class="metric-value" id="dup-count-badge">0 groups</span>
+                        </div>
+                        <div class="metric-icon orange"><i class="ti ti-copy-off"></i></div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-info">
+                            <span class="metric-label">Wasted Space</span>
+                            <span class="metric-value" id="dup-wasted-badge">0 GB</span>
+                        </div>
+                        <div class="metric-icon red"><i class="ti ti-trash-x"></i></div>
+                    </div>
+                </div>
+
+                <div class="panel duplicates-panel">
+                    <div class="panel-header">
+                        <h3>Identical Files Across Drives</h3>
+                        <p>Groups of files with matching MD5 signatures</p>
+                    </div>
+                    <div class="duplicates-list" id="duplicates-list-container">
+                        <!-- Dynamic duplicate listings will go here -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- SMART Health Tab -->
+            <section id="health-tab" class="tab-content">
+                <div class="panel health-panel">
+                    <div class="panel-header">
+                        <h3>Physical Disk Failure Prediction</h3>
+                        <p>SMART diagnostics query from physical hardware controllers</p>
+                    </div>
+                    <div class="health-grid" id="health-grid-container">
+                        <!-- Dynamic SMART drive statuses will be loaded here -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Settings Tab -->
+            <section id="settings-tab" class="tab-content">
+                <div class="settings-grid">
+                    <div class="panel">
+                        <div class="panel-header" style="display:flex; justify-content:space-between; align-items:center;">
+                            <h3>Google Sheets Configuration</h3>
+                            <button class="btn btn-secondary" title="Setup Instructions" onclick="openSyncInfoModal()" style="padding: 6px 10px; font-size: 11px;">
+                                <i class="ti ti-info-circle"></i> Instructions
+                            </button>
+                        </div>
+                        <div class="form-group">
+                            <label>Service Account JSON File</label>
+                            <div class="file-input-wrapper">
+                                <input type="text" id="setting-creds-path" placeholder="Path to credentials.json" value="credentials.json">
+                                <button class="btn btn-secondary" onclick="browseCredentialsFile()">Browse</button>
+                            </div>
+                            <p class="input-tip">Ensure your credentials file contains your Google cloud service account JSON key.</p>
+                        </div>
+                        <div class="form-group">
+                            <label>Google Sheet URL / ID</label>
+                            <input type="text" id="setting-sheet-id" placeholder="Enter Spreadsheet URL or Spreadsheet ID">
+                        </div>
+                        <div class="form-group-checkbox">
+                            <input type="checkbox" id="setting-autosync" checked>
+                            <label for="setting-autosync">Sync to Google Sheets automatically after scans</label>
+                        </div>
+                        <button class="btn btn-primary" onclick="saveSettings()">Save Configuration</button>
+                        
+                        <div style="margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--border-glass);">
+                            <label style="display: block; font-size: 13px; font-weight: 500; margin-bottom: 8px;">Multi-PC Sync / Import</label>
+                            <div style="display: flex; gap: 10px;">
+                                <button class="btn btn-secondary" onclick="triggerGoogleSync()" style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px;">
+                                    <i class="ti ti-cloud-upload"></i> Sync Sheets
+                                </button>
+                                <button class="btn btn-secondary" onclick="importCsvCatalog()" style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px;">
+                                    <i class="ti ti-file-import"></i> Import CSV Catalog
+                                </button>
+                            </div>
+                            <p class="input-tip" style="margin-top: 6px;">Pull sheet tables or load a backup CSV report to merge database catalogs across multiple systems.</p>
+                        </div>
+                    </div>
+
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Background Auto-Scan Intervals</h3>
+                        </div>
+                        <div class="form-group">
+                            <label for="setting-schedule-hours">Auto-Scan Interval</label>
+                            <select id="setting-schedule-hours">
+                                <option value="0">Disabled (Manual scan only)</option>
+                                <option value="1">Every Hour</option>
+                                <option value="12">Every 12 Hours</option>
+                                <option value="24">Daily (Every 24 Hours)</option>
+                                <option value="168">Weekly (Every 7 Days)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Report Exports</label>
+                            <div class="export-buttons">
+                                <button class="btn btn-secondary" onclick="exportReport('csv')">
+                                    <i class="ti ti-file-spreadsheet"></i> Export CSV Catalog
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Local Catalog Backups</h3>
+                        </div>
+                        <p class="input-tip" style="margin-bottom: 12px;">Automatic backups are generated inside your AppData directory after scans.</p>
+                        <div style="display: flex; flex-direction: column; gap: 10px;">
+                            <button class="btn btn-secondary" onclick="openBackupsFolder()" style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 6px;">
+                                <i class="ti ti-folder"></i> Open Backups Directory
+                            </button>
+                            <button class="btn btn-secondary" onclick="restoreBackupCsv()" style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 6px;">
+                                <i class="ti ti-file-upload"></i> Restore Catalog from CSV Backup
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="panel" style="grid-column: 1 / -1; border-color: rgba(225, 64, 55, 0.3); background: rgba(225, 64, 55, 0.02);">
+                        <div class="panel-header">
+                            <h3 style="color: #e14037; display: flex; align-items: center; gap: 6px;"><i class="ti ti-alert-triangle"></i> Important Sync & Remapping Warnings</h3>
+                        </div>
+                        <div style="font-size: 13px; line-height: 1.5; color: var(--text-primary); display: flex; flex-direction: column; gap: 12px;">
+                            <div style="display: flex; gap: 10px;">
+                                <i class="ti ti-cloud-download" style="color: var(--accent-orange); font-size: 18px; flex-shrink: 0; margin-top: 2px;"></i>
+                                <div>
+                                    <strong>Google Sheets Sync Override:</strong> Pulling from Google Sheets (Sync Down) will completely overwrite your local database records for those drives. Ensure any local scanner changes are pushed first.
+                                </div>
+                            </div>
+                            <div style="display: flex; gap: 10px;">
+                                <i class="ti ti-server-cog" style="color: var(--accent-orange); font-size: 18px; flex-shrink: 0; margin-top: 2px;"></i>
+                                <div>
+                                    <strong>Remapping Drive Letter Changes:</strong> Remapping relies on physical Volume Serial Numbers. When drive letters change, load the app dashboard or rescan locally *first* to auto-heal the path. Syncing from Sheets *before* local remapping will revert paths to stale drive letters.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Manage Catalog Tab -->
+            <section id="manage-tab" class="tab-content">
+                <div class="dashboard-grid">
+                    <div class="panel drive-map-panel" style="grid-column: 1 / -1;">
+                        <div class="panel-header">
+                            <h3>Manage Categories</h3>
+                            <p>Add custom tags with colors to organize your drives</p>
+                        </div>
+                        <div style="display: flex; gap: 10px; margin-bottom: 1rem; align-items: center;">
+                            <input type="text" id="new-category-name" placeholder="Category Name" style="flex: 1; padding: 8px; border-radius: 4px; border: 1px solid var(--border-glass); background: var(--surface-glass); color: white;">
+                            <input type="color" id="new-category-color" value="#4caf50" style="width: 40px; height: 38px; border: none; border-radius: 4px; cursor: pointer; background: transparent;">
+                            <button class="btn btn-primary" onclick="addCategory()">Add Category</button>
+                        </div>
+                        <div id="manage-categories-list" style="display: flex; flex-wrap: wrap; gap: 8px;">
+                            <!-- Dynamic category tags with delete button -->
+                        </div>
+                    </div>
+
+                    <div class="panel" style="grid-column: 1 / -1;">
+                        <div class="panel-header">
+                            <h3>Registered Drive Catalogs</h3>
+                            <p>Manage and delete cataloged drive databases</p>
+                        </div>
+                        
+                        <div class="search-bar-row" style="margin-bottom: 1rem;">
+                            <div class="search-input-wrapper">
+                                <i class="ti ti-search search-icon"></i>
+                                <input type="text" id="manage-drive-search" placeholder="Search drives..." oninput="filterManageDrives()">
+                            </div>
+                            <div class="filter-group" style="margin-left: 8px; min-width: 150px;">
+                                <select id="manage-drive-tag-filter" onchange="filterManageDrives()">
+                                    <option value="">All Tags</option>
+                                    <!-- Dynamic options -->
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="table-scroll">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Drive ID</th>
+                                    <th>Label</th>
+                                    <th>Path</th>
+                                    <th>Tag</th>
+                                    <th>Scanned Files</th>
+                                    <th>Last Scanned</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="manage-table-body">
+                                <!-- Dynamic list of drives with Delete button -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Scan Progress Overlay Modal -->
+    <div class="modal-overlay" id="scan-progress-modal">
+        <div class="modal-content glass-card">
+            <h3>Scanning Storage Directory...</h3>
+            <div class="progress-container">
+                <div class="progress-bar-wrapper">
+                    <div class="progress-bar-fill" id="scan-progress-fill"></div>
+                </div>
+                <div class="progress-status-row">
+                    <span id="scan-progress-percentage">0%</span>
+                    <span id="scan-progress-count">0/0 files</span>
+                </div>
+            </div>
+            <div class="scan-current-file-text" id="scan-current-file">Initializing tree walk...</div>
+            <div class="modal-actions">
+                <button class="btn btn-secondary" onclick="cancelScan()">Cancel Scan</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tag Selection / Add Drive Modal -->
+    <div class="modal-overlay" id="add-drive-modal">
+        <div class="modal-content glass-card">
+            <h3>Add Directory to Catalog</h3>
+            <div class="form-group">
+                <label>Folder Path</label>
+                <div class="file-input-wrapper">
+                    <input type="text" id="add-drive-path" readonly placeholder="No folder selected">
+                    <button class="btn btn-secondary" onclick="browseFolder()">Select Folder</button>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="add-drive-tag">Tag Category</label>
+                <select id="add-drive-tag">
+                    <!-- Dynamic options -->
+                </select>
+            </div>
+            <div class="modal-actions">
+                <button class="btn btn-secondary" onclick="closeAddDriveModal()">Cancel</button>
+                <button class="btn btn-primary" onclick="confirmAddDrive()">Start Scanning</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Google Sync Help Information Modal -->
+    <div class="modal-overlay" id="sync-info-modal">
+        <div class="modal-content glass-card" style="width: 550px; max-width: 95%;">
+            <h3>Google Sheets Setup Instructions</h3>
+            <div style="font-size: 13px; line-height: 1.6; color: var(--text-primary); margin-bottom: 1.5rem; max-height: 380px; overflow-y: auto; padding-right: 8px; text-align: left;">
+                <p><strong>Step 1: Get the credentials.json File</strong></p>
+                <ol style="padding-left: 20px; margin-top: 4px; display: flex; flex-direction: column; gap: 6px;">
+                    <li>Open the <a href="#" onclick="openExternalUrl('https://console.cloud.google.com/')" style="color:var(--accent-blue); text-decoration: underline;">Google Cloud Console</a>.</li>
+                    <li>Create a new Project (or select an existing one).</li>
+                    <li>Search for <strong>Google Sheets API</strong> and <strong>Google Drive API</strong>, and enable both.</li>
+                    <li>Go to <strong>APIs & Services &gt; Credentials</strong>.</li>
+                    <li>Click <strong>Create Credentials &gt; Service Account</strong>. Fill in the details and click Create.</li>
+                    <li>Click on the newly created service account, navigate to the <strong>Keys</strong> tab, click <strong>Add Key &gt; Create New Key</strong>, select <strong>JSON</strong>, and click Create.</li>
+                    <li>Save the downloaded file as <code>credentials.json</code> on your PC.</li>
+                </ol>
+                
+                <p style="margin-top: 1.25rem;"><strong>Step 2: Share Google Sheet with the Service Account</strong></p>
+                <ol style="padding-left: 20px; margin-top: 4px; display: flex; flex-direction: column; gap: 6px;">
+                    <li>Open your downloaded <code>credentials.json</code> file and copy the service account email (ends in <code>.gserviceaccount.com</code>).</li>
+                    <li>Open your target Google Sheet.</li>
+                    <li>Click the <strong>Share</strong> button (top right), paste the service account email address, assign it <strong>Editor</strong> permissions, and click Share.</li>
+                </ol>
+
+                <p style="margin-top: 1.25rem;"><strong>Step 3: Save Configuration in App</strong></p>
+                <ol style="padding-left: 20px; margin-top: 4px; display: flex; flex-direction: column; gap: 6px;">
+                    <li>In the Settings tab, click <strong>Browse</strong> next to "Service Account JSON File" and choose your downloaded <code>credentials.json</code>.</li>
+                    <li>Copy your Google Sheet URL from the browser and paste it into the <strong>Google Sheet URL / ID</strong> field.</li>
+                    <li>Click <strong>Save Configuration</strong>. Your catalog is now ready to sync!</li>
+                </ol>
+            </div>
+            <div class="modal-actions">
+                <button class="btn btn-primary" onclick="closeSyncInfoModal()">Got it!</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rescan Confirm Modal -->
+    <div class="modal-overlay" id="rescan-confirm-modal">
+        <div class="modal-content glass-card" style="text-align: center; max-width: 400px;">
+            <div style="font-size: 48px; color: #e14037; margin-bottom: 15px;">
+                <i class="ti ti-alert-triangle"></i>
+            </div>
+            <h3 style="margin-bottom: 10px;">CAUTION</h3>
+            <p style="margin-bottom: 20px;">Please ensure the drive is connected before proceeding.</p>
+            <div class="modal-actions" style="justify-content: center; margin-top: 10px;">
+                <button class="btn btn-secondary" onclick="closeRescanConfirmModal()">Cancel</button>
+                <button class="btn btn-primary" id="confirm-rescan-btn">Proceed</button>
+            </div>
+        </div>
+    </div>
+    <!-- Scan Confirm Modal -->
+    <div class="modal-overlay" id="scan-confirm-modal">
+        <div class="modal-content glass-card" style="text-align: center; max-width: 400px;">
+            <div style="font-size: 48px; color: #e14037; margin-bottom: 15px;">
+                <i class="ti ti-alert-triangle"></i>
+            </div>
+            <h3 style="margin-bottom: 10px;">CAUTION</h3>
+            <p style="margin-bottom: 20px;">This option is only used when a new drive has to be added. Do you want to continue?</p>
+            <div class="modal-actions" style="justify-content: center; margin-top: 10px;">
+                <button class="btn btn-secondary" onclick="closeScanConfirmModal()">Cancel</button>
+                <button class="btn btn-primary" onclick="proceedScanFolder()">Proceed</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- General Toast System -->
+    <div class="toast-container" id="toast-container"></div>
+    <script src="app.js"></script>
+</body>
+</html>

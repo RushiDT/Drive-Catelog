@@ -1,0 +1,174 @@
+DRIVES
+Drive Label,Path,Tag,Total Size,Used Size,Free Size,Last Scanned,Health Status,Volume Serial
+017_Us_Rush (D:),OFFLINE_20260714_142849_D:\,other,931.5 GB,929.5 MB,930.59 GB,2026-07-14 14:28:15,Healthy,B6CF67F5
+003_US_Ath (D:),OFFLINE_20260714_143015_D:\,other,931.46 GB,321.2 GB,610.26 GB,2026-07-14 14:29:21,Healthy,3AA97E97
+HCL_01 (D:),OFFLINE_20260714_143113_D:\,backup,931.48 GB,247.27 GB,684.21 GB,2026-07-14 14:30:27,Healthy,324ACE4C
+Lupin Indore_2026 (D:),OFFLINE_20260714_143502_D:\,other,1.82 TB,1.35 TB,480.57 GB,2026-07-14 14:31:13,Healthy,E063CDA1
+012_US_Web (D:),OFFLINE_20260714_143827_D:\,other,1.82 TB,834.04 GB,1.0 TB,2026-07-14 14:35:02,Healthy,04E573FB
+My Book (D:),D:\,backup,10.91 TB,9.28 TB,1.63 TB,2026-07-14 15:47:45,Healthy,4AB0A2EF
+Windows (C:),C:\,live,475.85 GB,226.58 GB,249.27 GB,2026-07-14 21:52:19,Healthy,F23AD83D
+
+FILES
+Drive Label,File Name,File Path,Size,Type,Modified Date,Checksum
+017_Us_Rush (D:),$RECYCLE.BIN,$RECYCLE.BIN,29.03 MB,Directory,2026-05-01 15:58:25,88995cdd4c49b67659171fa8e2818d19
+017_Us_Rush (D:),Movie,Movie,0 B,Directory,2026-05-20 13:28:48,cae96fab5acf5155073f1a0a272d7f03
+017_Us_Rush (D:),Rushikesh,Rushikesh,402.05 MB,Directory,2026-05-01 15:58:25,999aa20ba201fb9fe60cf918c16319a5
+017_Us_Rush (D:),Screenshot,Screenshot,1.19 MB,Directory,2026-05-21 13:34:48,8ea073c0558e398a8f728560238d743d
+017_Us_Rush (D:),System Volume Information,System Volume Information,88 B,Directory,2026-05-01 15:48:10,15bf1bf87d311fc190d8eaa9762ca4bd
+017_Us_Rush (D:),Without Reference,Without Reference,458.4 MB,Directory,2026-05-19 10:04:26,9d9e4421e29afe0be3743be0b2009b8b
+017_Us_Rush (D:),installer,installer,22.12 MB,Directory,2026-07-14 14:19:12,084233754c0d7748c62ac97863b74fa1
+003_US_Ath (D:),$RECYCLE.BIN,$RECYCLE.BIN,129 B,Directory,2023-05-31 16:36:59,7bd679b78a02ebb2ffd7f4cafac4d2f6
+003_US_Ath (D:),.Spotlight-V100,.Spotlight-V100,4.18 MB,Directory,2025-10-06 12:58:54,c43ef7581a982d5b2cb87a6ba0818580
+003_US_Ath (D:),016_AIBDF_life line_on_ 03.mov,016_AIBDF_life line_on_ 03.mov,5.36 GB,Video,2026-04-15 14:25:18,af2d7c75daa5b5567ba27a20b6afbb85
+003_US_Ath (D:),AIBDF,AIBDF,931.46 GB,Directory,2026-07-14 14:29:21,123b168de5a60401655eb20f9010b1df
+003_US_Ath (D:),01_AIBDF - Out of shadows concept .pdf,AIBDF/01_AIBDF - Out of shadows concept .pdf,58.73 KB,Document,2025-08-04 14:07:12,035ea7626bea9c3c659f279b89886c7a
+003_US_Ath (D:),AIBDF Production details.docx,AIBDF/AIBDF Production details.docx,15.74 KB,Document,2025-07-25 16:26:18,e0bb995d18dc116d2cd2f6515acd824e
+003_US_Ath (D:),Awareness camp,AIBDF/Awareness camp,2.89 MB,Directory,2025-06-24 12:38:08,72361291168296d0c2371372a608cf4d
+003_US_Ath (D:),City shots,AIBDF/City shots,6.73 MB,Directory,2025-06-24 12:52:50,772c7c633fb8f37b2dbbd09a1fe3e91a
+003_US_Ath (D:),Interview frames,AIBDF/Interview frames,9.27 MB,Directory,2025-06-24 12:32:58,5f36fc2707675095e36e8b8ca902cd73
+003_US_Ath (D:),Patient diagnosing,AIBDF/Patient diagnosing,12.16 MB,Directory,2025-06-24 12:38:08,d477c4062fed91263aaed1fc62613e89
+003_US_Ath (D:),Patient portraits  - CSR,AIBDF/Patient portraits  - CSR,2.58 MB,Directory,2025-06-24 12:28:32,5a76569f4ef5786d8731493980a1cba0
+003_US_Ath (D:),Print,AIBDF/Print,735.35 KB,Directory,2025-09-16 16:39:02,165268743282c25594b51c1220a69fe6
+003_US_Ath (D:),Questions,AIBDF/Questions,66.23 KB,Directory,2025-07-30 12:14:55,c657ad53f61cd9955fd4ee45aa7e04d7
+003_US_Ath (D:),Radhika,AIBDF/Radhika,38.74 KB,Directory,2025-06-24 12:52:56,bee42d0f134c0678617a1024c30ee8f4
+003_US_Ath (D:),Schedule,AIBDF/Schedule,85.07 KB,Directory,2025-09-12 14:13:47,d71b780b3379e724d06abc824e50c371
+003_US_Ath (D:),Script,AIBDF/Script,845.72 KB,Directory,2025-07-30 16:01:02,780b4567dd9b32abff7380fb85e85061
+003_US_Ath (D:),Staff and doctor portraits,AIBDF/Staff and doctor portraits,5.8 MB,Directory,2025-06-24 12:52:56,fbbccd9ac41c0bdedb4410a4a11e1ee9
+003_US_Ath (D:),cropped-AIBDF-Logo-208x54-1.jpg,AIBDF/cropped-AIBDF-Logo-208x54-1.jpg,12.11 KB,Image,2025-07-30 12:32:14,422e763aba1d4f695d3c0e31c8c0b9a2
+003_US_Ath (D:),All That Breathes (2022) [1080p] [BluRay] [5.1] [YTS.MX],All That Breathes (2022) [1080p] [BluRay] [5.1] [YTS.MX],1.81 GB,Directory,2025-05-08 14:32:32,304e7149767ab3898bae70b2fa7d9a84
+003_US_Ath (D:),Alleima,Alleima,1.15 GB,Directory,2024-07-31 10:25:10,e4b1fe2b69173a6df0a72b75cc1b2664
+003_US_Ath (D:),Artlist - 100000k,Artlist - 100000k,78.73 MB,Directory,2025-08-04 16:27:03,bb56590474e8a95c18169c7d49f9c36d
+003_US_Ath (D:),Assignment for interns,Assignment for interns,8.77 MB,Directory,2025-04-28 11:22:21,6b455ad1c77f10f6f126b5d0a2d437ca
+003_US_Ath (D:),CEEW - heat,CEEW - heat,130.37 MB,Directory,2024-10-10 13:47:36,60266f63622b25ec3290e70097969733
+003_US_Ath (D:),Centpro,Centpro,203.44 MB,Directory,2025-04-02 12:02:50,8c233890d7277a418b4f8bc6d8620f6b
+003_US_Ath (D:),Chimp.Empire.S01.COMPLETE.720p.NF.WEBRip.x264-GalaxyTV[TGx],Chimp.Empire.S01.COMPLETE.720p.NF.WEBRip.x264-GalaxyTV[TGx],1.82 GB,Directory,2025-05-08 14:32:38,08aafc93b6d54838667fde893400722f
+003_US_Ath (D:),Cinematographer check list,Cinematographer check list,87.87 KB,Directory,2023-07-07 16:26:35,5ba4f7951696f95b6fd957ef1281f9e6
+003_US_Ath (D:),Clean electric,Clean electric,1.11 GB,Directory,2024-01-05 15:00:17,39bf82b5ebf2613b5f3ea7d7bb78a193
+003_US_Ath (D:),Co existence alt eff,Co existence alt eff,5.9 GB,Directory,2026-06-22 14:07:09,12b47c5880c68aa259418f2e1fcf85c0
+003_US_Ath (D:),DW - GQ,DW - GQ,2.35 MB,Directory,2023-09-15 10:55:26,6377a260e01960d5e92a666d51929e16
+003_US_Ath (D:),DW - choices,DW - choices,1.82 GB,Directory,2023-06-01 10:39:08,2b72c51766de0a52089cab328c5e5277
+003_US_Ath (D:),DW - eco India,DW - eco India,945.73 MB,Directory,2024-11-05 11:54:44,7d6552d81254a3a4ffc17700a5460f4c
+003_US_Ath (D:),DW- HER,DW- HER,5.31 GB,Directory,2023-06-01 10:27:34,d07cf6cacc3ce460f47b2174b205de1c
+003_US_Ath (D:),Dassault systems,Dassault systems,377.29 MB,Directory,2023-12-08 21:12:20,16ce492b1628405020262b76d867831d
+003_US_Ath (D:),Deck references,Deck references,21.15 MB,Directory,2024-04-22 11:04:19,5a9e7df40d78dbff22f3e94faee2f897
+003_US_Ath (D:),Dia Introduction Video Scirpt Brief.pdf,Dia Introduction Video Scirpt Brief.pdf,150.45 KB,Document,2025-09-30 12:56:54,bda281e9b0f157842072ea507b55fc74
+003_US_Ath (D:),Dream reels,Dream reels,2.47 GB,Directory,2023-09-26 13:43:19,ffc480b9b3583ca2c2574672cc1e74fe
+003_US_Ath (D:),DriveCatalogSetup.exe,DriveCatalogSetup.exe,22.12 MB,Installer,2026-07-14 11:40:18,f68cc966484b9f174cf5c9c30d0f9b7b
+003_US_Ath (D:),Drone,Drone,37.53 GB,Directory,2024-01-13 15:51:42,f01bea2e0249c731a39489891d33b4cd
+003_US_Ath (D:),Dummy Folder System,Dummy Folder System,10.85 KB,Directory,2023-06-15 17:06:12,9f700f7fbb351fa509600e94f8d2f223
+003_US_Ath (D:),Dw her latest,Dw her latest,66.46 MB,Directory,2024-02-22 12:28:54,b8e7b47ec0b95096b2fe88fda18d539f
+003_US_Ath (D:),German production Deck,German production Deck,24.24 MB,Directory,2024-05-30 14:28:04,072e20bb54a849c8524c10f77a557575
+003_US_Ath (D:),Godambhe files,Godambhe files,3.19 GB,Directory,2023-06-01 10:31:42,67e772b0cc029d54ab133cc36fb9acae
+003_US_Ath (D:),Grafitti,Grafitti,51.06 GB,Directory,2025-03-03 11:27:02,49ab905c440061ffe364a59f411daba6
+003_US_Ath (D:),Gudiya files,Gudiya files,51.51 KB,Directory,2023-05-05 11:57:40,ad8056cff0d0c35b77af5321569e9c15
+003_US_Ath (D:),HER - Season 6,HER - Season 6,17.57 MB,Directory,2025-08-08 19:04:53,a76a97daa47521e1f94f076dbab7296d
+003_US_Ath (D:),Hard disk naming convention,Hard disk naming convention,8.54 KB,Directory,2023-06-12 10:10:56,d3d6a0909ac709f6780f27da2fc28f94
+003_US_Ath (D:),Hyundai HCE,Hyundai HCE,0 B,Directory,2024-04-05 12:21:21,96446c588f412c65a4437c8485ce2a84
+003_US_Ath (D:),Hyundai Pre-production,Hyundai Pre-production,8.7 GB,Directory,2023-06-01 11:46:56,ce70a64c2365d88be367fc2b99ccb148
+003_US_Ath (D:),IBC - Designed to SYU,IBC - Designed to SYU,233.7 MB,Directory,2026-02-13 11:58:51,ae61d5449725c18ea2aa27e9214df9af
+003_US_Ath (D:),IGCC,IGCC,28.91 KB,Directory,2023-06-01 10:18:48,286d6666e09cadc3f7937d6851c29296
+003_US_Ath (D:),Intangles,Intangles,4.5 MB,Directory,2024-03-20 16:33:09,eeaa6a1aec51d5713b07d8cb67bc474b
+003_US_Ath (D:),Intern projects,Intern projects,10.31 MB,Directory,2025-09-24 14:14:46,45b7038d4029745af4f2b5fa8d60515f
+003_US_Ath (D:),Interview frames - screen grabs,Interview frames - screen grabs,41.14 MB,Directory,2023-10-18 16:31:52,729cab6a50dab201ba5c86c652d827dd
+003_US_Ath (D:),Japalouppe,Japalouppe,16.5 KB,Directory,2023-06-01 11:58:00,71150251d114b7238d7bc00a3cb695f2
+003_US_Ath (D:),KeraKoll,KeraKoll,55.54 MB,Directory,2024-10-02 15:59:26,b93930980a6d1647a16054d5d39372dd
+003_US_Ath (D:),LMB reels for instagram,LMB reels for instagram,87.86 GB,Directory,2023-06-15 17:06:12,262efc0d0f36194a5ba2763e01ea6d8d
+003_US_Ath (D:),LUPIN INDORE,LUPIN INDORE,2.61 GB,Directory,2024-04-03 13:25:02,5bbb248c9e6b786920aed3e2f76f0952
+003_US_Ath (D:),Laal Maati screening,Laal Maati screening,11.41 GB,Directory,2025-01-31 14:48:53,1f8c7f8658e603155075ff32e4a4fc9b
+003_US_Ath (D:),Learning Colorgrad,Learning Colorgrad,1.87 GB,Directory,2023-06-20 11:45:56,5186ad505b1ad1bf141d99a5331bf462
+003_US_Ath (D:),Lulla naagar office visuals,Lulla naagar office visuals,7.29 GB,Directory,2024-11-28 10:22:43,d62e0b3fb6f5e3eedf4ce761e22c3586
+003_US_Ath (D:),Lupin CDMO,Lupin CDMO,17.2 GB,Directory,2023-05-24 09:14:50,a53371857e94d8ce88a3351f0aafac0c
+003_US_Ath (D:),MY11Circle assets,MY11Circle assets,8.27 GB,Directory,2024-02-24 16:10:50,d2304a7e604dff736a94929a796d15ad
+003_US_Ath (D:),McCabe & Mrs. Miller (1971) [1080p] [YTS.MX],McCabe & Mrs. Miller (1971) [1080p] [YTS.MX],2.02 GB,Directory,2026-01-30 15:17:21,8f4cbecdc2c325605a755504370161e6
+003_US_Ath (D:),Naturosolate - Indus biotech,Naturosolate - Indus biotech,131.78 MB,Directory,2023-07-07 14:56:11,aa3951a55f3cf638b8c704a2cf36330c
+003_US_Ath (D:),New folder,New folder,0 B,Directory,2026-05-18 14:43:37,28b6b05fe95e457b9ad4c4d552b89073
+003_US_Ath (D:),One Battle After Another (2025) [1080p] [WEBRip] [5.1] [YTS.MX],One Battle After Another (2025) [1080p] [WEBRip] [5.1] [YTS.MX],2.99 GB,Directory,2025-12-18 15:11:24,3e84fa4efa5e437e2c0319dbc20e6509
+003_US_Ath (D:),PIONEER,PIONEER,1.84 MB,Directory,2023-06-01 10:22:38,bfe0e3597f9da331d74bacd9b5a4a2b1
+003_US_Ath (D:),Parkour Pune,Parkour Pune,3.2 GB,Directory,2026-03-02 10:40:33,e94f84cffd9fdf53314ee44e6d39f0d2
+003_US_Ath (D:),Resolve Project Backups,Resolve Project Backups,11.95 GB,Directory,2023-10-07 13:19:33,5bc6474a8417c44f523fa82854357fd0
+003_US_Ath (D:),SRKKF,SRKKF,157.3 MB,Directory,2026-05-26 14:42:23,587db88c2dfe6e8c4f0bb90c430d7f2c
+003_US_Ath (D:),Studio alternatives,Studio alternatives,4.37 MB,Directory,2023-06-01 12:00:11,1e4c1b80448b3ae28bebd5af9cff4dfb
+003_US_Ath (D:),System Volume Information,System Volume Information,88 B,Directory,2023-05-30 15:52:39,15bf1bf87d311fc190d8eaa9762ca4bd
+003_US_Ath (D:),Typewriter,Typewriter,50.07 MB,Directory,2024-01-18 05:51:13,6cf026d6e3f7d90c98170469137e9160
+003_US_Ath (D:),Without,Without,7.84 GB,Directory,2025-07-25 15:10:28,798f54daa5effc52d2dc2473ef7f0c5c
+003_US_Ath (D:),choice joker,choice joker,12.88 GB,Directory,2025-08-22 16:18:35,ecb7cace9aa821836db5ea73253301be
+003_US_Ath (D:),lmb t shirt design files,lmb t shirt design files,25.74 MB,Directory,2025-01-21 11:25:27,7a226c2e49932fbf194227aec00cf252
+003_US_Ath (D:),movie,movie,0 B,Directory,2025-12-18 15:11:11,cae96fab5acf5155073f1a0a272d7f03
+003_US_Ath (D:),old,old,0 B,Directory,2023-04-05 14:23:48,1db58ea852df216d260a2f8d4b78b162
+003_US_Ath (D:),transcom,transcom,149.29 MB,Directory,2026-02-16 11:34:05,adfafa6033bd000c1d9ac9fa6baa3294
+003_US_Ath (D:),vox pop,vox pop,11.9 GB,Directory,2026-05-01 16:20:19,b3756fcbe21dd53204b6b7f58f84e86a
+HCL_01 (D:),$RECYCLE.BIN,$RECYCLE.BIN,129 B,Directory,2026-07-10 13:31:33,7bd679b78a02ebb2ffd7f4cafac4d2f6
+HCL_01 (D:),System Volume Information,System Volume Information,0 B,Directory,2025-02-26 14:04:51,017b9b44930b18f7ad03698c89d84504
+HCL_01 (D:),Vimeo Files,Vimeo Files,931.48 GB,Directory,2026-07-14 14:30:27,103c42c4f610b82b81987f40928b5078
+HCL_01 (D:),2013 -2015,Vimeo Files/2013 -2015,3.08 GB,Directory,2026-02-05 16:39:11,9df1deb60ded775577758e25a433040f
+HCL_01 (D:),2016-2017,Vimeo Files/2016-2017,3.5 GB,Directory,2026-02-05 16:39:47,3bf8134f23e9df187970664cc71c1ee0
+HCL_01 (D:),2018,Vimeo Files/2018,20.95 GB,Directory,2026-02-05 16:44:17,5eff7a28d7a89579eb9ab06749df95bd
+HCL_01 (D:),2019,Vimeo Files/2019,19.0 GB,Directory,2026-02-05 16:48:49,600174762deffac698c08e3229adf059
+HCL_01 (D:),2020,Vimeo Files/2020,7.17 GB,Directory,2026-02-05 16:50:15,1cd600a37dedd88c9556709cc46bcdec
+HCL_01 (D:),2021,Vimeo Files/2021,24.74 GB,Directory,2026-02-05 16:55:18,1a47dc1562ad9ee7e9e1e18a9843f846
+HCL_01 (D:),2022,Vimeo Files/2022,34.73 GB,Directory,2026-02-05 17:26:52,c11fc74f91bf470ab1a90a5b71b9df48
+HCL_01 (D:),2023,Vimeo Files/2023,92.82 GB,Directory,2026-02-05 17:14:41,cd5949974963b83dab99356ff5edfc3b
+HCL_01 (D:),2024,Vimeo Files/2024,23.23 GB,Directory,2026-02-05 17:19:29,168a9fc69d6afefad1a8d3064579a840
+HCL_01 (D:),2025,Vimeo Files/2025,17.93 GB,Directory,2026-02-05 17:30:41,b3974ec3be999d305eb0e20c9ce8b9d8
+Lupin Indore_2026 (D:),$RECYCLE.BIN,$RECYCLE.BIN,129 B,Directory,2026-07-02 12:35:07,7bd679b78a02ebb2ffd7f4cafac4d2f6
+Lupin Indore_2026 (D:),Lupin Indore,Lupin Indore,1.35 TB,Directory,2026-01-12 19:52:52,1b8b6c1435d7c5ddf67ff99b2219b9bf
+Lupin Indore_2026 (D:),System Volume Information,System Volume Information,0 B,Directory,2025-02-26 16:50:09,017b9b44930b18f7ad03698c89d84504
+012_US_Web (D:),$RECYCLE.BIN,$RECYCLE.BIN,85.66 GB,Directory,2023-06-13 11:10:55,4ba74a30a9dba49b00a06f6895644eb2
+012_US_Web (D:),Hindi Dictionary Reel,Hindi Dictionary Reel,129.81 GB,Directory,2025-09-25 10:48:50,601f2c8ec7dea07649dba31ba3ebae0a
+012_US_Web (D:),Khalil Gibran,Khalil Gibran,13.32 MB,Directory,2026-03-20 10:58:40,a5e5b3739ac1fb1406d7a7164f061b0f
+012_US_Web (D:),System Volume Information,System Volume Information,88 B,Directory,2023-06-09 16:11:11,15bf1bf87d311fc190d8eaa9762ca4bd
+012_US_Web (D:),Vaibhav_30 Days challenge,Vaibhav_30 Days challenge,1.71 GB,Directory,2026-04-27 14:48:35,c1b32fe0f28c2c57b5e59ae7c8bbe9ae
+012_US_Web (D:),Vimeo Files,Vimeo Files,247.14 GB,Directory,2026-01-29 12:30:59,107f425977a62066a55fc7bc3784cb28
+012_US_Web (D:),changbhala show 2 raw files,changbhala show 2 raw files,34.68 GB,Directory,2026-06-22 15:05:58,5eed0bc69fd8a36060d7d286eda42800
+012_US_Web (D:),old,old,275.08 GB,Directory,2026-01-29 11:43:40,037c09fbf986141c0fc9b0f572dfee3a
+012_US_Web (D:),the raw project day 3 interview,the raw project day 3 interview,45.08 GB,Directory,2026-06-02 14:21:34,e22d3305ca7d4ac16104865442027f78
+My Book (D:),$RECYCLE.BIN,$RECYCLE.BIN,65.4 GB,Directory,2025-07-23 12:48:20,f71504408c432b08ff849ea3764224cd
+My Book (D:),AIBDF,AIBDF,450.8 GB,Directory,2025-09-17 19:16:08,abe060c4599cd4595765e77ff5f050d2
+My Book (D:),Alleima - computer vision,Alleima - computer vision,370.64 GB,Directory,2025-11-13 19:36:08,20180ab4058f54816553c1e33376c0f4
+My Book (D:),DW Archive,DW Archive,7.48 TB,Directory,2025-07-23 12:48:20,dacb10c15501e53b7656ed7bfca4358d
+My Book (D:),Assets,DW Archive/Assets,5.69 GB,Directory,2025-02-28 11:27:50,0104b7e3d510ed29d6ba21b32da1820c
+My Book (D:),Choices - Season 2,DW Archive/Choices - Season 2,3.04 TB,Directory,2025-02-27 15:33:26,f41e8ee921ad693eac2815439d791851
+My Book (D:),DW Global Queens,DW Archive/DW Global Queens,239.51 GB,Directory,2025-02-27 17:53:50,137de7d2a986d4a67761148ee303143e
+My Book (D:),Eco India,DW Archive/Eco India,695.84 GB,Directory,2025-02-27 20:00:16,bb44c2515406438c773f3a632c14416b
+My Book (D:),HER - Season 4,DW Archive/HER - Season 4,811.84 GB,Directory,2025-02-28 00:26:58,14c19acc359394adb599b6bde857a64e
+My Book (D:),HER - Season 5,DW Archive/HER - Season 5,599.91 GB,Directory,2025-02-27 18:49:54,0d6df5ff21381568cef83f7df44fb5c8
+My Book (D:),HER - Season 6,DW Archive/HER - Season 6,929.17 GB,Directory,2025-07-04 18:04:22,ae729df9cfcb990f017bdec0af14af0a
+My Book (D:),HER - Season 7,DW Archive/HER - Season 7,1.24 TB,Directory,2026-03-24 10:57:34,3247813c8c0df748246334e39e0f0022
+My Book (D:),Install Western Digital Software for Mac.dmg,Install Western Digital Software for Mac.dmg,649.22 KB,Installer,2023-10-10 06:45:10,7e575df056b4692c5a89de4620156646
+My Book (D:),Install Western Digital Software for Windows.exe,Install Western Digital Software for Windows.exe,720.54 KB,Installer,2023-10-10 06:45:50,f81955c78518751aad23f7df62d22953
+My Book (D:),Smita - baking,Smita - baking,379.47 GB,Directory,2023-06-21 14:22:12,08e24a8eb764caffa78cd3d012c75efc
+My Book (D:),System Volume Information,System Volume Information,88 B,Directory,2025-01-16 14:34:46,15bf1bf87d311fc190d8eaa9762ca4bd
+My Book (D:),eco india_rivers of pune,eco india_rivers of pune,557.28 GB,Directory,2023-06-21 14:22:12,5a9977bd850ce32d4d7290d84b7aa14b
+Windows (C:),$Recycle.Bin,$Recycle.Bin,171.08 KB,Directory,2025-12-11 23:45:00,fc4e9c1e40c699ae328a0303e1abbead
+Windows (C:),.GamingRoot,.GamingRoot,28 B,Other,2025-12-31 21:18:05,4e2042aabd9ff2d19007754d03b09229
+Windows (C:),Config.Msi,Config.Msi,0 B,Directory,2026-03-11 15:17:13,652d1632e859005b9e0774e5c7a919e2
+Windows (C:),Documents and Settings,Documents and Settings,0 B,Directory,2026-07-14 15:18:33,fcf86ab2c639536ff9cc7a706c434ec8
+Windows (C:),DumpStack.log.tmp,DumpStack.log.tmp,12.0 KB,Other,2026-07-04 23:16:12,
+Windows (C:),MinGW,MinGW,475.85 GB,Directory,2026-07-14 21:52:19,c6d466c0523b5236e7fdf5190e0a6f9a
+Windows (C:),bin,MinGW/bin,73.92 MB,Directory,2026-01-30 20:39:11,d418148efc0bdda254bfdd96df00a00f
+Windows (C:),include,MinGW/include,5.32 MB,Directory,2026-01-30 20:39:00,d95bf8ed70492faa9566c6898812c1a9
+Windows (C:),lib,MinGW/lib,59.15 MB,Directory,2026-01-30 20:39:06,4429f990dfd8e8023798f3d540d94fef
+Windows (C:),libexec,MinGW/libexec,96.51 MB,Directory,2026-01-30 20:39:03,8685581e9eb49ac994dee1b119d30aa5
+Windows (C:),mingw32,MinGW/mingw32,13.84 MB,Directory,2026-01-30 20:39:01,4527df9a7316143f22606e3366280832
+Windows (C:),msys,MinGW/msys,90.8 MB,Directory,2026-01-30 20:38:34,fea8a818f4d0ec2190b03f9054dd3f59
+Windows (C:),share,MinGW/share,13.79 MB,Directory,2026-01-30 20:39:11,2703f0343d376e54fb677cd0eab81bb4
+Windows (C:),var,MinGW/var,69.68 MB,Directory,2026-01-30 20:34:32,0fcba55dfd702c9449cfa802c55f8c6d
+Windows (C:),OneDriveTemp,OneDriveTemp,0 B,Directory,2025-12-13 10:45:42,b8b4efd9405f987a44c3bdc7c4f8ea7a
+Windows (C:),PerfLogs,PerfLogs,0 B,Directory,2024-04-01 12:56:06,179eac0e88a00ce1fff020401bf5d366
+Windows (C:),Program Files,Program Files,13.99 GB,Directory,2026-05-30 17:53:46,ff7b5f6f47ef46dc0d3ad6726fc85bae
+Windows (C:),Program Files (x86),Program Files (x86),3.69 GB,Directory,2026-07-13 20:13:20,0eccccfe730cdc3bdd9aa214714b1a46
+Windows (C:),ProgramData,ProgramData,3.37 GB,Directory,2026-05-30 17:34:28,d83acebbe754ff9b10a3d8da84293b1a
+Windows (C:),Python314,Python314,153.47 MB,Directory,2026-01-16 23:39:38,97d4c93d6ec1a13df008b99a679d4836
+Windows (C:),Recovery,Recovery,1.11 KB,Directory,2025-12-12 00:24:18,f37a38b1ad5caa256d93c2a0626f060d
+Windows (C:),SWSetup,SWSetup,317.3 MB,Directory,2025-12-21 15:12:52,5bd6efd811429933c7b1ee3588ab97f4
+Windows (C:),System Volume Information,System Volume Information,0 B,Directory,2026-07-13 17:51:05,017b9b44930b18f7ad03698c89d84504
+Windows (C:),System.Sav,System.Sav,177.35 MB,Directory,2026-02-16 16:59:10,de03c36d6c961a21cf51171775a3d168
+Windows (C:),Users,Users,147.59 GB,Directory,2026-07-14 15:18:33,c8972f80eb27f5d63c026f62776c0ce2
+Windows (C:),Windows,Windows,43.76 GB,Directory,2026-06-19 11:33:29,a534e0d9bc71a0c3813963019a5cd4da
+Windows (C:),XboxGames,XboxGames,0 B,Directory,2026-01-13 20:37:23,00cd1acdbafea6e67173a6a5abc06e92
+Windows (C:),hiberfil.sys,hiberfil.sys,6.16 GB,Other,2026-07-14 10:09:08,
+Windows (C:),hp,hp,100.09 MB,Directory,2025-09-26 09:28:14,0c2d85bdd6c1cc6a56031e3896b80d18
+Windows (C:),inetpub,inetpub,0 B,Directory,2025-12-12 00:34:50,3776c19e9667db2fb5b56a452959c86c
+Windows (C:),pagefile.sys,pagefile.sys,6.26 GB,Other,2026-07-14 21:40:33,
+Windows (C:),swapfile.sys,swapfile.sys,16.0 MB,Other,2026-07-04 23:16:12,
+Windows (C:),tmp,tmp,0 B,Directory,2026-05-03 23:16:35,0ab5c28749a6f1fb99248e45db18e83c
